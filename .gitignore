@@ -1,0 +1,18 @@
+# Whitelist: the repository tracks only the English notebooks, the English HTML reports and this README.
+# Everything else (src/, scripts/, tests/, config, docs/, data, intermediate reports, environments) stays local.
+
+/*
+!/.gitignore
+!/README.md
+
+!/notebooks/
+/notebooks/*
+!/notebooks/*.ipynb
+
+!/reports/
+/reports/*
+!/reports/html/
+/reports/html/*
+!/reports/html/*.html
+
+.ipynb_checkpoints/
